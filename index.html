@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test Game</title>
+</head>
+<body>
+  <h1>Test Game</h1>
+  <button onclick="this.innerText='It works!'">
+    Tap me
+  </button>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js");
+    }
+  </script>
+</body>
+</html>
